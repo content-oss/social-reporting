@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Fluencer · Social Media Report · August 2025 - Wyndham San Diego Bayside</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { box-sizing: border-box; }
+        :root {
+            --primary-gradient: linear-gradient(135deg, #DB4A2B 0%, #ff6b4a 100%);
+            --secondary-gradient: linear-gradient(135deg, #ff6b4a 0%, #DB4A2B 100%);
+            --brand-primary: #DB4A2B;
+            --glass-bg: rgba(255, 255, 255, 0.1);
+            --glass-border: rgba(255, 255, 255, 0.2);
+            --text-primary: #1a1a2e;
+            --text-secondary: #4a5568;
+            --text-muted: #718096;
+            --shadow-sm: 0 2px 4px rgba(0,0,0,0.05);
+            --shadow-md: 0 4px 6px rgba(0,0,0,0.07);
+            --shadow-lg: 0 10px 15px rgba(0,0,0,0.1);
+            --shadow-xl: 0 20px 25px rgba(0,0,0,0.15);
+            --border-radius: 16px;
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        body {
+            font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: #0a0a0a;
+            color: var(--text-primary);
+            margin: 0;
+            letter-spacing: -0.02em;
+            line-height: 1.4;
+            min-height: 100vh;
+            position: relative;
+            overflow-x: hidden;
+        }
+        body::before {
+            content: '';
+            position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+            background:
+                radial-gradient(circle at 20% 50%, rgba(219, 74, 43, 0.3), transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(255, 107, 74, 0.2), transparent 50%),
+                radial-gradient(circle at 40% 20%, rgba(219, 74, 43, 0.2), transparent 50%);
+            z-index: -1;
+        }
+        .container { max-width: 1200px; margin: 40px auto; padding: 0 24px; position: relative; z-index: 1; }
+        .header { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 32px; }
+        .brand { font-size: 2.5rem; font-weight: 800; letter-spacing: -0.03em; animation: slideIn 0.8s ease-out; background: var(--primary-gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; display: inline-block; }
+        @keyframes slideIn { from { opacity: 0; transform: translateX(-30px); } to { opacity: 1; transform: translateX(0); } }
+        .brand-main { color: #fff; }
+        .brand-accent { background: var(--secondary-gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; font-weight: 800; }
+        .report-period { color: rgba(255, 255, 255, 0.7); font-size: 1.1rem; font-weight: 500; letter-spacing: -0.01em; }
+        .card { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: var(--border-radius); padding: 32px; margin-bottom: 24px; box-shadow: var(--shadow-lg); transition: var(--transition); }
+        .platform-card { background: rgba(255, 255, 255, 0.05); }
+        .platform-header { display: flex; align-items: center; gap: 16px; margin-bottom: 24px; }
+        .platform-icon { width: 48px; height: 48px; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: white; box-shadow: var(--shadow-md); }
+        .platform-icon.ig { background: linear-gradient(45deg, #833AB4, #FD1D1D, #F77737); }
+        .platform-icon.fb { background: #1877F2; }
+        .platform-title { font-size: 1.5rem; font-weight: 700; color: #fff; letter-spacing: -0.02em; }
+        .platform-handle { font-size: 1rem; font-weight: 400; color: rgba(255, 255, 255, 0.6); margin-left: 8px; }
+        .metrics-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 20px; }
+        .metric { text-align: center; padding: 16px; background: rgba(255, 255, 255, 0.05); border-radius: 12px; transition: var(--transition); }
+        .metric:hover { background: rgba(255, 255, 255, 0.08); transform: translateY(-2px); }
+        .metric-value { font-size: 2rem; font-weight: 800; color: #fff; letter-spacing: -0.03em; margin-bottom: 4px; }
+        .metric-label { font-size: 0.875rem; color: rgba(255, 255, 255, 0.6); font-weight: 500; }
+        .metric-sub { font-size: 0.8rem; color: rgba(255,255,255,0.6); margin-top: 2px; }
+        .metric.highlight { background: var(--primary-gradient); position: relative; }
+        .metric.highlight .metric-value, .metric.highlight .metric-label { color: #fff; text-shadow: 0 2px 4px rgba(0,0,0,0.2); }
+        .section-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+        .section-header h2 { font-size: 1.75rem; font-weight: 800; color: #fff; margin: 0; letter-spacing: -0.02em; }
+        .section-desc { color: rgba(255, 255, 255, 0.7); font-size: 1.05rem; margin-bottom: 32px; line-height: 1.6; }
+        .chart-container { position: relative; height: 300px; margin-top: 20px; background: rgba(0, 0, 0, 0.3); border-radius: 12px; padding: 20px; box-shadow: inset 0 2px 4px rgba(0,0,0,0.1); }
+        .footer { text-align: center; padding: 40px 0; color: rgba(255, 255, 255, 0.5); font-size: 0.9rem; letter-spacing: -0.01em; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="brand">
+                <span class="brand-main">travel</span>
+                <span class="brand-accent">fluencer</span>
+            </div>
+            <div class="report-period">August 2025 · Wyndham San Diego Bayside</div>
+        </header>
+
+        <!-- Instagram Card -->
+        <section class="card platform-card">
+            <div class="platform-header">
+                <div class="platform-icon ig">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zM5.838 12a6.162 6.162 0 1112.324 0 6.162 6.162 0 01-12.324 0zM12 16a4 4 0 110-8 4 4 0 010 8zm4.965-10.405a1.44 1.44 0 112.881.001 1.44 1.44 0 01-2.881-.001z" fill="white"/></svg>
+                </div>
+                <div class="platform-title">Instagram <span class="platform-handle">@wyndhamsd</span></div>
+            </div>
+            <div class="metrics-row">
+                <div class="metric"><div class="metric-value">1.2K</div><div class="metric-label">Followers</div></div>
+                <div class="metric"><div class="metric-value">11K</div><div class="metric-label">Total Impressions</div></div>
+                <div class="metric"><div class="metric-value">128</div><div class="metric-label">Total Engagements</div></div>
+            </div>
+        </section>
+
+        <!-- Facebook Card -->
+        <section class="card platform-card">
+            <div class="platform-header">
+                <div class="platform-icon fb">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" fill="white"/></svg>
+                </div>
+                <div class="platform-title">Facebook <span class="platform-handle">Wyndham San Diego Bayside</span></div>
+            </div>
+            <div class="metrics-row">
+                <div class="metric"><div class="metric-value">8.1K</div><div class="metric-label">Followers</div></div>
+                <div class="metric"><div class="metric-value">39.3K</div><div class="metric-label">Total Impressions</div></div>
+                <div class="metric"><div class="metric-value">88</div><div class="metric-label">Total Engagements</div></div>
+            </div>
+        </section>
+
+        
+        <!-- Insights Section -->
+        <section class="card" style="
+            background: linear-gradient(135deg, rgba(219,74,43,0.75) 0%, rgba(255,107,74,0.75) 100%);
+            border: 1px solid rgba(255,255,255,0.12);
+            box-shadow: var(--shadow-md);
+        ">
+            <h3 style="color:#fff; margin-bottom:12px; font-size:1.5rem; font-weight:800; letter-spacing:-0.01em;">AI-Powered Insights</h3>
+            <p style="color:#fff; margin:0 0 12px 0; line-height:1.8; font-size:1.05rem;">Across Instagram and Facebook, we delivered 50.3K total impressions, 216 total engagements and +8 net followers.</p>
+            <ul style="color:#fff; line-height:1.8; padding-left:20px; margin:0; list-style: disc;"><li style="margin-bottom:8px;">Instagram grew +8 followers (+0.7%), ending at 1.2K.</li><li style="margin-bottom:8px;">Facebook followers held steady at 8.1K.</li><li style="margin-bottom:8px;">Instagram delivered 11K impressions and 128 engagements.</li><li style="margin-bottom:8px;">Facebook delivered 39.3K impressions and 88 engagements; peak impressions 2,520 on Aug 19 (99% above avg).</li></ul>
+        </section>
+            
+
+        <footer class="footer">Powered by <span class="brand-accent">travel fluencer</span> analytics · Generated September 03, 2025</footer>
+    </div>
+
+    <script>
+        // Animate metric values on load
+        setTimeout(() => {
+            document.querySelectorAll('.metric-value').forEach(v => {
+                v.style.opacity = '0';
+                setTimeout(() => { v.style.transition = 'opacity 0.5s'; v.style.opacity = '1'; }, Math.random() * 500);
+            });
+        }, 100);
+    </script>
+</body>
+</html>
